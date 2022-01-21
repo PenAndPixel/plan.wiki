@@ -6,4 +6,4 @@ These are draft values and may not matter late.
 4. Human is better than robot
    Unless robot sounds like a drunk human
    Unless drunk human is indistinguishable from robot
-5. #4 Flow State is Great!
+5. Flow State is Great!
